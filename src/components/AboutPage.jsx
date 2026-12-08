@@ -25,17 +25,17 @@ const AboutPage = ({ onBack }) => {
             </button>
 
             <div className='text-center'>
-                <h1 className='text-4xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>About us</h1>
+                <h1 className='text-3xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>About us</h1>
                 <p className='mt-4 text-gray-200 max-w-2xl mx-auto'>
                     pizzashop — 2015-jıldan beri Nókis xalqına eń dámli pizzalardı jetkerip keledi.
                     Biz ushın hár bir buyırtpa — bul quwanısh hám isenim.
                 </p>
             </div>
 
-            <div className='mt-12 glass p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-10 items-center'>
-                <img className='float-anim glow-img w-full max-w-sm mx-auto' src={img2} alt='pizzashop' />
+            <div className='mt-8 md:mt-12 glass p-6 sm:p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center'>
+                <img className='float-anim glow-img w-full max-w-xs sm:max-w-sm mx-auto' src={img2} alt='pizzashop' />
                 <div>
-                    <h2 className='text-3xl font-extrabold text-gradient'>Biz kimler?</h2>
+                    <h2 className='text-2xl sm:text-3xl font-extrabold text-gradient'>Biz kimler?</h2>
                     <p className='mt-4 text-gray-200 leading-relaxed'>
                         Biz kishi ashxanadan baslap, búgingi kúnde mıńlaǵan tilekler menen isleymiz.
                         Taza ónimler, haqıyqıy italiya retsepti hám juwshı dám — bul bizdiń tiykarǵı
@@ -44,9 +44,9 @@ const AboutPage = ({ onBack }) => {
                 </div>
             </div>
 
-            <h2 className='mt-20 text-center text-4xl font-extrabold text-gradient'>Lokaciya</h2>
+            <h2 className='mt-12 md:mt-20 text-center text-2xl sm:text-4xl font-extrabold text-gradient'>Lokaciya</h2>
 
-            <div className='mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6'>
+            <div className='mt-6 md:mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6'>
                 {info.map((it, i) => (
                     <div
                         key={it.title}
@@ -69,7 +69,7 @@ const AboutPage = ({ onBack }) => {
                 ))}
             </div>
 
-            <div className='mt-12 glass p-8 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-10 items-center'>
+            <div className='mt-8 md:mt-12 glass p-6 sm:p-8 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center'>
                 <div className='relative rounded-2xl overflow-hidden min-h-[220px] bg-gradient-to-br from-orange-500/30 to-red-600/30 border border-orange-400/40 flex items-center justify-center'>
                     <div className='text-center'>
                         <div className='text-6xl animate-bounce'>📍</div>
@@ -77,7 +77,7 @@ const AboutPage = ({ onBack }) => {
                     </div>
                 </div>
                 <div>
-                    <h2 className='text-2xl font-extrabold text-gradient'>Qalay jetip barıw?</h2>
+                    <h2 className='text-xl sm:text-2xl font-extrabold text-gradient'>Qalay jetip barıw?</h2>
                     <ol className='mt-4 space-y-3 text-gray-200'>
                         {steps.map((s, i) => (
                             <li key={i} className='flex gap-3'>
@@ -92,7 +92,7 @@ const AboutPage = ({ onBack }) => {
                         href='https://www.google.com/maps/search/?api=1&query=Nukus+pizzashop'
                         target='_blank'
                         rel='noopener noreferrer'
-                        className='glow-btn inline-block mt-6 bg-gradient-to-r from-red-500 to-orange-400 text-white font-bold px-8 py-3 rounded-full transition-all duration-300 hover:scale-105'
+                        className='glow-btn inline-block mt-6 w-full sm:w-auto text-center bg-gradient-to-r from-red-500 to-orange-400 text-white font-bold px-8 py-3 rounded-full transition-all duration-300 hover:scale-105'
                     >
                         Kartada ashıw
                     </a>

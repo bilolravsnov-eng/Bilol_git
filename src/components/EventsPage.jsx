@@ -24,13 +24,13 @@ const EventsPage = ({ onBack }) => {
             </button>
 
             <div className='text-center'>
-                <h1 className='text-4xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>Events</h1>
+                <h1 className='text-3xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>Events</h1>
                 <p className='mt-4 text-gray-200 max-w-xl mx-auto'>
                     Pizza menen baylanıslı eń jaqsı aksiyalar hám shegirmeler. Paydalanıp qalıń!
                 </p>
             </div>
 
-            <div className='mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8'>
+            <div className='mt-8 md:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8'>
                 {events.map((e, i) => (
                     <div
                         key={e.title}
@@ -45,12 +45,12 @@ const EventsPage = ({ onBack }) => {
                                 <img
                                     src={e.img}
                                     alt={e.title}
-                                    className='glow-img w-40 h-40 object-contain'
+                                    className='glow-img w-32 sm:w-40 h-32 sm:h-40 object-contain'
                                 />
                             </div>
                         </div>
                         <div className='text-4xl'>{e.icon}</div>
-                        <h3 className='mt-3 text-2xl font-bold text-orange-300'>{e.title}</h3>
+                        <h3 className='mt-3 text-xl sm:text-2xl font-bold text-orange-300'>{e.title}</h3>
                         <p className='text-gray-300 text-sm mt-2'>{e.desc}</p>
                         <button
                             onClick={() => setOrdered(e.title)}

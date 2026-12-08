@@ -24,7 +24,7 @@ const PizzaPage = ({ onBack }) => {
             </button>
 
             <div className='text-center'>
-                <h1 className='text-4xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>
+                <h1 className='text-3xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>
                     Pizza Menu
                 </h1>
                 <p className='mt-4 text-gray-200 max-w-xl mx-auto'>
@@ -32,7 +32,7 @@ const PizzaPage = ({ onBack }) => {
                 </p>
             </div>
 
-            <div className='mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8'>
+            <div className='mt-8 md:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8'>
                 {pizzas.map((p, i) => (
                     <div
                         key={p.name}
@@ -44,11 +44,11 @@ const PizzaPage = ({ onBack }) => {
                                 <img
                                     src={p.img}
                                     alt={p.name}
-                                    className='glow-img w-48 h-48 object-contain'
+                                    className='glow-img w-40 sm:w-48 h-40 sm:h-48 object-contain'
                                 />
                             </div>
                         </div>
-                        <h3 className='mt-4 text-2xl font-bold text-orange-300'>{p.name}</h3>
+                        <h3 className='mt-4 text-xl sm:text-2xl font-bold text-orange-300'>{p.name}</h3>
                         <p className='text-gray-300 text-sm mt-1'>{p.desc}</p>
                         <div className='mt-4 text-xl font-bold text-white'>{p.price} сум</div>
                         <button

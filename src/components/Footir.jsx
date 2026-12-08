@@ -6,7 +6,7 @@ const Footir = () => {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
 
-                        <h1 className="text-3xl font-bold text-gradient cursor-pointer">
+                        <h1 className="text-2xl sm:text-3xl font-bold text-gradient cursor-pointer">
                             pizzashop
                         </h1>
 

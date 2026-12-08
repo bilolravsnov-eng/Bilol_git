@@ -21,7 +21,7 @@ const Navbar = ({ onHome, onMenu, onEvents, onAbout, onLogo }) => {
         <div className='w-[90%] md:w-[85%] mx-auto fade-up'>
             <header>
                 <nav className='glass flex items-center justify-between px-4 md:px-6 py-[14px] md:py-[16px] mt-4 md:mt-5 relative'>
-                    <h1 onClick={onLogo} className='text-xl md:text-2xl font-bold text-gradient cursor-pointer'>pizzashop</h1>
+                    <h1 onClick={onLogo} className='text-lg sm:text-xl md:text-2xl font-bold text-gradient cursor-pointer'>pizzashop</h1>
 
                     <div className='hidden md:flex items-center gap-[45px]'>
                         {links.map((l) => (
