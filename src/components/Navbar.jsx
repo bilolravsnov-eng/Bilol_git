@@ -1,20 +1,18 @@
 
-import React from 'react'
 import img from '../assets/shopping-bag.svg'
 
-const Navbar = () => {
+const Navbar = ({ onHome, onMenu, onEvents, onAbout, onLogo }) => {
     return (
-        <div className='w-[85%] mx-auto'>
+        <div className='w-[85%] mx-auto fade-up'>
             <header>
-                <nav className='flex items-center justify-between py-[20px]'>
-
-                    <h1 className='text-2xl font-bold'>pizzashop</h1>
+                <nav className='glass flex items-center justify-between px-6 py-[16px] mt-5'>
+                    <h1 onClick={onLogo} className='text-2xl font-bold text-gradient cursor-pointer'>pizzashop</h1>
 
                     <div className='flex items-center gap-[45px]'>
-                        <h2>Home</h2>
-                        <h2>Menu</h2>
-                        <h2>Events</h2>
-                        <h2>About us</h2>
+                        <h2 onClick={onHome} className='nav-link'>Home</h2>
+                        <h2 onClick={onMenu} className='nav-link'>Menu</h2>
+                        <h2 onClick={onEvents} className='nav-link'>Events</h2>
+                        <h2 onClick={onAbout} className='nav-link'>About us</h2>
                     </div>
 
                     <div className='flex items-center gap-5'>
@@ -23,7 +21,7 @@ const Navbar = () => {
                                 Log in
                             </span>
                         </button>
-                        <img className='w-7 h-7' src={img} alt="Shopping bag" />
+                        <img className='w-7 h-7 transition-transform duration-300 hover:scale-125 cursor-pointer' src={img} alt="Shopping bag" />
                     </div>
 
                 </nav>

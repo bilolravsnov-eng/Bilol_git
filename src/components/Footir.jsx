@@ -1,14 +1,12 @@
-import React from 'react'
-
 const Footir = () => {
     return (
-        <div className='mx-auto max-[100%] w-[85%]'>
+        <div className='mx-auto max-[100%] w-[85%] fade-up'>
             <footer className=" text-white py-16">
                 <div className="w-[85%] mx-auto">
 
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
 
-                        <h1 className="text-3xl font-bold text-orange-500 hover:text-orange-300 transition duration-300 cursor-pointer">
+                        <h1 className="text-3xl font-bold text-gradient cursor-pointer">
                             pizzashop
                         </h1>
 
