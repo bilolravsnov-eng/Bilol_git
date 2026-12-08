@@ -13,7 +13,7 @@ const CardPage = ({ onBack }) => {
 
     if (paid) {
         return (
-            <div className='mx-auto w-[85%] py-20 text-center fade-up'>
+            <div className='mx-auto w-[90%] md:w-[85%] py-20 text-center fade-up'>
                 <div className='glass max-w-md mx-auto p-12'>
                     <div className='text-6xl'>✅</div>
                     <h1 className='mt-6 text-3xl font-extrabold text-gradient'>Tólem qabıl etildi!</h1>
@@ -30,7 +30,7 @@ const CardPage = ({ onBack }) => {
     }
 
     return (
-        <div className='mx-auto w-[85%] py-10 fade-up'>
+        <div className='mx-auto w-[90%] md:w-[85%] py-10 fade-up'>
             <button
                 onClick={onBack}
                 className='mb-8 glass px-6 py-2 text-orange-300 font-bold transition-all duration-300 hover:scale-105 hover:text-white cursor-pointer'
@@ -39,7 +39,7 @@ const CardPage = ({ onBack }) => {
             </button>
 
             <div className='text-center'>
-                <h1 className='text-5xl md:text-6xl font-extrabold text-gradient leading-tight'>Karta toldırıw</h1>
+                <h1 className='text-4xl sm:text-5xl md:text-6xl font-extrabold text-gradient leading-tight'>Karta toldırıw</h1>
                 <p className='mt-4 text-gray-200 max-w-xl mx-auto'>Karta maǵlıwmatların kiritiń hám buyırtpanı tastıyıqlań.</p>
             </div>
 

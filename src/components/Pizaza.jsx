@@ -12,30 +12,30 @@ const Pizaza = ({ onOpenMenu, onOpenCard }) => {
         <>
 
 
-            <div className=' mx-auto max-[100%] w-[85%]'>
-                <div className=' text-5xl py-[10px] fade-up' style={{ animationDelay: '0.15s' }}>
-                    <h1 className='text-gradient font-extrabold leading-tight'>The Fastest <br /> Pizza      Delivery</h1>
+            <div className='mx-auto w-[90%] md:w-[85%]'>
+                <div className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl py-[10px] fade-up' style={{ animationDelay: '0.15s' }}>
+                    <h1 className='text-gradient font-extrabold leading-tight'>The Fastest <br /> Pizza Delivery</h1>
                 </div>
 
                 <div>
                     <div className='fade-up' style={{ animationDelay: '0.3s' }}>
-                        <h6 className='text-gray-200'>We will deliver juicy pizza for your family in <br /> 30 minutes, if the courier is late - pizza is free!</h6>
+                        <h6 className='text-gray-200 text-sm sm:text-base'>We will deliver juicy pizza for your family in <br className='hidden sm:block' /> 30 minutes, if the courier is late - pizza is free!</h6>
                     </div>
 
 
                     <div className='py-[10px] fade-up' style={{ animationDelay: '0.45s' }}>
-                        <img className='float-anim glow-img' src={img1} alt="" />
+                        <img className='float-anim glow-img w-full max-w-md mx-auto' src={img1} alt="" />
                     </div>
                 </div>
 
 
-                <div className='fade-up flex items-center w-[390px] h-[95px] border-2 border-orange-400 rounded-full overflow-hidden glass' style={{ animationDelay: '0.6s' }}>
+                <div className='fade-up flex items-center w-full max-w-[390px] h-[80px] md:h-[95px] border-2 border-orange-400 rounded-full overflow-hidden glass' style={{ animationDelay: '0.6s' }}>
 
-                    <button onClick={onOpenMenu} className='glow-btn w-1/2 h-full bg-gradient-to-r from-red-500 to-orange-400 text-white text-3xl font-bold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-orange-500/40 cursor-pointer'>
+                    <button onClick={onOpenMenu} className='glow-btn w-1/2 h-full bg-gradient-to-r from-red-500 to-orange-400 text-white text-xl sm:text-2xl md:text-3xl font-bold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-orange-500/40 cursor-pointer'>
                         To order
                     </button>
 
-                    <button onClick={onOpenMenu} className='w-1/2 h-full text-orange-400 text-2xl font-bold transition-all duration-300 hover:bg-orange-500 hover:text-white hover:scale-105 cursor-pointer'>
+                    <button onClick={onOpenMenu} className='w-1/2 h-full text-orange-400 text-base sm:text-xl md:text-2xl font-bold transition-all duration-300 hover:bg-orange-500 hover:text-white hover:scale-105 cursor-pointer'>
                         Pizza-Menu
                     </button>
                 </div>

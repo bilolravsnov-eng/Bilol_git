@@ -15,7 +15,7 @@ const EventsPage = ({ onBack }) => {
     const [ordered, setOrdered] = useState(null)
 
     return (
-        <div className='mx-auto w-[85%] py-10 fade-up'>
+        <div className='mx-auto w-[90%] md:w-[85%] py-10 fade-up'>
             <button
                 onClick={onBack}
                 className='mb-8 glass px-6 py-2 text-orange-300 font-bold transition-all duration-300 hover:scale-105 hover:text-white cursor-pointer'
@@ -24,7 +24,7 @@ const EventsPage = ({ onBack }) => {
             </button>
 
             <div className='text-center'>
-                <h1 className='text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>Events</h1>
+                <h1 className='text-4xl sm:text-5xl md:text-7xl font-extrabold text-gradient leading-tight'>Events</h1>
                 <p className='mt-4 text-gray-200 max-w-xl mx-auto'>
                     Pizza menen baylanıslı eń jaqsı aksiyalar hám shegirmeler. Paydalanıp qalıń!
                 </p>

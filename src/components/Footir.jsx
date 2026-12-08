@@ -1,10 +1,10 @@
 const Footir = () => {
     return (
-        <div className='mx-auto max-[100%] w-[85%] fade-up'>
-            <footer className=" text-white py-16">
-                <div className="w-[85%] mx-auto">
+        <div className='mx-auto w-[90%] md:w-[85%] fade-up'>
+            <footer className="text-white py-12 md:py-16">
+                <div className="w-full mx-auto">
 
-                    <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
 
                         <h1 className="text-3xl font-bold text-gradient cursor-pointer">
                             pizzashop
@@ -41,7 +41,7 @@ const Footir = () => {
 
                     </div>
 
-                    <div className="flex flex-col md:flex-row justify-between items-center gap-8 mt-24">
+                    <div className="flex flex-col md:flex-row justify-between items-center gap-8 mt-16 md:mt-24">
 
                         <a href="tel:+93733355533"
                             className="text-orange-500 text-2xl hover:text-orange-300 hover:scale-105 transition duration-300">
